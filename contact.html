@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Mikreselasie Abiy</title>
+    <!-- Removed Tailwind CDN and updated stylesheet reference -->
+    <link rel="stylesheet" href="style.css">
+    <!--  <script src="https://cdn.tailwindcss.com"></script> -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <!-- Fixed background class name to use pure CSS -->
+    <header class="fixed top-0 w-full z-50 bg-background-80 backdrop-blur-md border-b border-border">
+        <nav class="container px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="text-2xl font-bold text-primary glow-text">Mikre.</div>
+                <ul class="hidden md:flex space-x-8">
+                    <li><a href="index.html" class="text-foreground hover:text-primary transition-colors duration-300">Home</a></li>
+                    <li><a href="about.html" class="text-foreground hover:text-primary transition-colors duration-300">About</a></li>
+                    <li><a href="services.html" class="text-foreground hover:text-primary transition-colors duration-300">Services</a></li>
+                    <li><a href="portfolio.html" class="text-foreground hover:text-primary transition-colors duration-300">Portfolio</a></li>
+                    <li><a href="contact.html" class="text-primary glow-text">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contact Section -->
+    <main class="pt-32 pb-20">
+        <div class="container px-6">
+            <!-- Added font-montserrat class for proper typography -->
+            <h1 class="text-4xl lg:text-6xl font-black text-center text-foreground glow-text mb-16 font-montserrat">
+                Get in Touch
+            </h1>
+            
+            <div class="max-w-2xl mx-auto">
+                <div class="bg-card p-8 rounded-lg glow-border">
+                    <form class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-foreground mb-2">Name</label>
+                            <input type="text" 
+                                   id="name" 
+                                   name="name" 
+                                   class="w-full px-4 py-3 bg-input border border-border rounded-lg text-foreground placeholder-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-300"
+                                   placeholder="Your full name">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-foreground mb-2">Email</label>
+                            <input type="email" 
+                                   id="email" 
+                                   name="email" 
+                                   class="w-full px-4 py-3 bg-input border border-border rounded-lg text-foreground placeholder-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-300"
+                                   placeholder="your.email@example.com">
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-foreground mb-2">Message</label>
+                            <textarea id="message" 
+                                      name="message" 
+                                      rows="6"
+                                      class="w-full px-4 py-3 bg-input border border-border rounded-lg text-foreground placeholder-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-300 resize-none"></textarea>        
+                        </div>
+                        <button type="submit">Send Message</button>
+                    </form>      
+                </div>
+        </div>                
+    </main>
+    
+ </body>                       
